@@ -1,101 +1,61 @@
-<h1 align="center"loco_descontrol</h1>
+<h1 align="center">Chris · locodescontrol</h1>
 
 <p align="center">
-  <b>Desarrollador enfocado en backend, automatizacion, APIs y bots para Discord</b><br/>
-  Construyendo herramientas reales con JavaScript, Node.js, OpenClaw e integraciones orientadas a sistemas.
+  Desarrollador enfocado en backend, automatización y herramientas que resuelven problemas reales.<br />
+  JavaScript · Node.js · APIs · Bots de Discord · OpenClaw
 </p>
 
 <p align="center">
-  <a href="https://github.com/locodescontrol">
-    <img src="https://komarev.com/ghpvc/?username=locodescontrol&label=Visitas%20al%20perfil&color=0d1117&style=flat" alt="Visitas al perfil" />
-  </a>
   <a href="https://github.com/locodescontrol?tab=followers">
-    <img src="https://img.shields.io/github/followers/locodescontrol?label=Seguidores&style=flat&color=111111" alt="Seguidores" />
+    <img src="https://img.shields.io/github/followers/locodescontrol?label=Seguidores&style=flat&color=7c3aed&labelColor=171717" alt="Seguidores de GitHub" />
   </a>
   <a href="https://github.com/locodescontrol?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositorios-Activos-161b22?style=flat&logo=github" alt="Repositorios" />
+    <img src="https://img.shields.io/badge/Proyectos-Disponibles-171717?style=flat&logo=github" alt="Proyectos disponibles" />
   </a>
 </p>
 
 ---
 
-## Sobre mi
+## Sobre mí
 
-Soy un desarrollador en crecimiento constante, enfocado en construir proyectos que funcionen de verdad.
-Me interesa el backend, la automatizacion, la creacion de APIs, los bots de Discord y las herramientas con estetica oscura y mentalidad dev.
+Construyo aplicaciones, APIs y automatizaciones con una idea bastante simple: que funcionen bien en el mundo real. Me interesan el backend, las integraciones entre servicios, los bots para comunidades y las herramientas con una interfaz cuidada.
 
-No me interesa llenar un perfil con humo: prefiero aprender creando, romper cosas, mejorarlas y convertir ideas en sistemas utiles.
+Prefiero aprender creando: probar una idea, depurarla y convertirla en un sistema útil.
 
----
+## Stack
 
-## Habilidades
-
-- Desarrollo backend con **Node.js** y **JavaScript**
-- Creacion de **APIs** e integraciones entre servicios
-- Bots de **Discord** y flujos automatizados
-- Herramientas conectadas a **OpenClaw**
-- Proyectos personales, experimentos tecnicos y utilidades para desarrollo
-- Configuración y creación de Servidores/ Networks de **MC**
-
----
-
-## Stack actual
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,php,git,github,vscode,linux" alt="Stack actual" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,php,git,github,linux,vscode" alt="JavaScript, Node.js, PHP, Git, GitHub, Linux y VS Code" />
 </p>
 
----
+## Proyectos destacados
 
-## Lo que encontraras en este perfil
+| Proyecto | Qué es | Tecnología |
+| --- | --- | --- |
+| [**PerfumeStock**](https://github.com/locodescontrol/PerfumeStock) | Inventario privado de perfumes con colecciones independientes, API y panel web. [Ver instancia](https://sukek.site/) | React, Vite, Express, MongoDB |
+| [**3BotDiscordHost**](https://github.com/locodescontrol/3BotDiscordHost) | Utilidad para iniciar, monitorizar y reiniciar varios bots de Discord desde una sola instancia. | Node.js |
+| [**GalleryWEB**](https://github.com/locodescontrol/GalleryWEB) | Galería web autoactualizable para organizar, visualizar y compartir imágenes y vídeos. | PHP |
 
-- Proyectos personales construidos desde cero
-- APIs para casos de uso reales
-- Bots e integraciones para Discord
-- Automatizaciones y herramientas orientadas a desarrolladores
-- Pruebas, prototipos y sistemas que voy puliendo con el tiempo
+## En lo que trabajo
 
----
+- APIs REST y servicios backend con Node.js.
+- Automatizaciones e integraciones entre herramientas.
+- Bots de Discord y sistemas para comunidades.
+- Proyectos personales que priorizan utilidad, privacidad y una buena experiencia de uso.
 
-## Intereses
-
-- Arquitectura backend
-- Diseno y desarrollo de APIs REST
-- Automatizacion de tareas y flujos de trabajo
-- Bots de Discord y herramientas conectadas a comunidades
-- OpenClaw, integraciones y utilidades para entornos reales
-
----
-
-## Estadisticas
+## Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=locodescontrol&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=locodescontrol&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=locodescontrol&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=locodescontrol&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
 </p>
-
----
 
 ## Contacto
 
-<p align="left">
-  <a href="https://discord.com/users/227210156365185024">
-    <img src="https://img.shields.io/badge/Discord-Contactar-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</p>
+<a href="https://discord.com/users/227210156365185024">
+  <img src="https://img.shields.io/badge/Discord-Contactar-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Contactar por Discord" />
+</a>
 
 ---
 
-## Actividad
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lincolnjota/lincolnjota/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lincolnjota/lincolnjota/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/lincolnjota/lincolnjota/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-<p align="center">
-  <i>"Construyendo APIs, automatizando ideas y convirtiendo caos en codigo."</i>
-</p>
+<p align="center"><i>Construyendo sistemas útiles, una iteración a la vez.</i></p>
