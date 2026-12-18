@@ -2,7 +2,8 @@
 
 <p align="center">
   Desarrollador enfocado en backend, automatización y herramientas que resuelven problemas reales.<br />
-  JavaScript · Node.js · APIs · Bots de Discord · OpenClaw
+  JavaScript · Node.js · APIs · Bots de Discord · OpenClaw · Robotica
+
 </p>
 
 <p align="center">
