@@ -26,7 +26,7 @@ Prefiero aprender creando: probar una idea, depurarla y convertirla en un sistem
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,php,git,github,linux,vscode" alt="JavaScript, Node.js, PHP, Git, GitHub, Linux y VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,php,git,github,linux,vscode,arduino,cpp,c,figma&theme=dark" alt="JavaScript, Node.js, PHP, Git, GitHub, Linux, VS Code, Arduino, C++ y C" />
 </p>
 
 ## Proyectos destacados
