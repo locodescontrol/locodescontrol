@@ -37,7 +37,7 @@ Prefiero aprender creando: probar una idea, depurarla y convertirla en un sistem
 | [**3BotDiscordHost**](https://github.com/locodescontrol/3BotDiscordHost) | Utilidad para iniciar, monitorizar y reiniciar varios bots de Discord desde una sola instancia. | Node.js |
 | [**GalleryWEB**](https://github.com/locodescontrol/GalleryWEB) | Galería web autoactualizable para organizar, visualizar y compartir imágenes y vídeos. | PHP |
 | [**Broker**](https://sukek.site/404) | auto robot controlado por interfaz web. | C++ |
-| [**GalleryWEB**](https://github.com/locodescontrol/GalleryWEB) | Galería web autoactualizable para organizar, visualizar y compartir imágenes y vídeos. | PHP |
+| [**Cozmito**](https://sukek.site/404) | robot autonomo al mero estilo de cozmo bot | C++ |
 
 ## En lo que trabajo
 
