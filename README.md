@@ -33,11 +33,11 @@ Prefiero aprender creando: probar una idea, depurarla y convertirla en un sistem
 
 | Proyecto | Qué es | Tecnología |
 | --- | --- | --- |
-| [**PerfumeStock**](https://github.com/locodescontrol/PerfumeStock) | Inventario privado de perfumes con colecciones independientes, API y panel web. [Ver instancia](https://sukek.site/) | React, Vite, Express, MongoDB |
-| [**3BotDiscordHost**](https://github.com/locodescontrol/3BotDiscordHost) | Utilidad para iniciar, monitorizar y reiniciar varios bots de Discord desde una sola instancia. | Node.js |
-| [**GalleryWEB**](https://github.com/locodescontrol/GalleryWEB) | Galería web autoactualizable para organizar, visualizar y compartir imágenes y vídeos. | PHP |
-| [**Broker**](https://sukek.site/404) | auto robot controlado por interfaz web. | C++, JavaScript, Html y Css |
-| [**Cozmito**](https://sukek.site/404) | robot autonomo al mero estilo de cozmo bot | C++,Html, JavaScripty Css |
+| <a href="https://github.com/locodescontrol/PerfumeStock" target="_blank" rel="noopener noreferrer">Perfumoteca</a> | Inventario privado de perfumes con colecciones independientes, API y panel web. [Ver instancia](https://sukek.site/) | React, Vite, Express, MongoDB |
+| <a href="https://github.com/locodescontrol/3BotDiscordHos" target="_blank" rel="noopener noreferrer">3BotDiscordHost</a> | Utilidad para iniciar, monitorizar y reiniciar varios bots de Discord desde una sola instancia. | Node.js |
+| <a href="https://github.com/locodescontrol/GalleryWEB" target="_blank" rel="noopener noreferrer">GalleryWEB</a> | Galería web autoactualizable para organizar, visualizar y compartir imágenes y vídeos. | PHP |
+| <a href="https://sukek.site/404" target="_blank" rel="noopener noreferrer">Broker</a> | auto robot controlado por interfaz web. | C++, JavaScript, Html y Css |
+| <a href="https://sukek.site/404" target="_blank" rel="noopener noreferrer">Cozmito</a> | robot autonomo al mero estilo de cozmo bot | C++,Html, JavaScripty Css |
 
 ## En lo que trabajo
 
