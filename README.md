@@ -36,6 +36,8 @@ Prefiero aprender creando: probar una idea, depurarla y convertirla en un sistem
 | [**PerfumeStock**](https://github.com/locodescontrol/PerfumeStock) | Inventario privado de perfumes con colecciones independientes, API y panel web. [Ver instancia](https://sukek.site/) | React, Vite, Express, MongoDB |
 | [**3BotDiscordHost**](https://github.com/locodescontrol/3BotDiscordHost) | Utilidad para iniciar, monitorizar y reiniciar varios bots de Discord desde una sola instancia. | Node.js |
 | [**GalleryWEB**](https://github.com/locodescontrol/GalleryWEB) | Galería web autoactualizable para organizar, visualizar y compartir imágenes y vídeos. | PHP |
+| [**Broker**](https://sukek.site/404) | auto robot controlado por interfaz web. | C++ |
+| [**GalleryWEB**](https://github.com/locodescontrol/GalleryWEB) | Galería web autoactualizable para organizar, visualizar y compartir imágenes y vídeos. | PHP |
 
 ## En lo que trabajo
 
